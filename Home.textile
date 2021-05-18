@@ -1,0 +1,2 @@
+Welcome to the AssignmentSample-Repo wiki!
+This is just a sample repository to create various GitHub actions. This is just a simple sample repository.
